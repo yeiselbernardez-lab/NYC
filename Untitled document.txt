@@ -1,0 +1,208 @@
+﻿Product Requirements Document (PRD)
+Product Name: The Streets of New York
+ Platform: Native Web Application (React)
+Document Version: 1.0
+________________
+
+
+1. Overview
+The Streets of New York is an interactive, animated web application built using React that simulates a stylized NYC street scene. Users interact with the experience by clicking buttons representing different people. Each button click triggers a corresponding character to appear and walk across a New York City street from left to right.
+The application emphasizes inclusivity, visual storytelling, and simple user interaction, combining animation, layout design, and state management in a clean, centered interface.
+________________
+
+
+2. Goals & Objectives
+* Create a visually engaging NYC-inspired street scene
+
+* Allow users to spawn multiple animated characters via button clicks
+
+* Ensure each button click results in one new character animation
+
+* Maintain a clean, accessible, and easy-to-understand UI
+
+* Demonstrate React fundamentals: state management, component rendering, and animation
+
+________________
+
+
+3. Features
+3.1 Interactive Character Buttons
+   * Five distinct buttons, each representing a unique person
+
+   * Clicking a button spawns a new instance of that person
+
+   * Buttons can be clicked multiple times to spawn multiple characters
+
+3.2 Animated Street Crossing
+      * Characters walk from the left side of the screen to the right
+
+      * Each character animates independently
+
+      * Multiple characters can be on screen simultaneously
+
+3.3 NYC Street Environment
+         * Background includes:
+
+            * NYC-style skyscrapers
+
+            * Small storefronts (e.g., bodegas, delis, shops)
+
+            * A wide street suitable for walking animations
+
+            * Crosswalk area with Walk / Stop pedestrian signs
+
+3.4 Centralized Layout & Branding
+               * Light grey page background
+
+               * Large, centered, easy-to-read title button:
+
+                  * Text: “THE STREETS OF NEW YORK”
+
+                     * Clear visual hierarchy separating title, street scene, and controls
+
+________________
+
+
+4. Character Definitions
+Each button corresponds to a specific character type:
+                        1. Black woman with afro hair
+
+                        2. White woman with blonde hair
+
+                        3. Man with an afro and a large beard
+
+                        4. Little light-skinned girl with curly hair
+
+                        5. Elderly man with a very long beard and a cane
+
+Each character:
+                           * Appears immediately upon button click
+
+                           * Walks fully across the street from left to right
+
+                           * Is visually distinct from the others
+
+________________
+
+
+5. User Stories
+Primary User Stories
+                              * As a user, I want to click a button and see a person walk across the street so that I feel like I’m interacting with a living city.
+
+                              * As a user, I want to click the same button multiple times and see multiple people so that the street feels busy and dynamic.
+
+                              * As a user, I want clear visuals and readable buttons so that the experience is easy to understand.
+
+Secondary User Stories
+                                 * As a user, I want the NYC environment to feel authentic with buildings and stores.
+
+                                 * As a user, I want smooth animations so that the experience feels polished.
+
+________________
+
+
+6. Technical Requirements
+6.1 Frontend
+                                    * Framework: React (Native Web)
+
+                                    * Language: JavaScript (ES6+)
+
+                                    * Styling: CSS (or CSS-in-JS)
+
+                                    * Animation:
+
+                                       * CSS animations or transitions
+
+                                       * Each character animation runs independently
+
+6.2 State Management
+                                          * Maintain an array of active characters
+
+                                          * Each button click:
+
+                                             * Adds a new character object to state
+
+                                             * Triggers a new render and animation
+
+                                                * No upper limit on the number of characters
+
+6.3 Performance
+                                                   * Animations should not block UI interactions
+
+                                                   * Characters should be removed from the DOM after exiting the screen (optional enhancement)
+
+________________
+
+
+7. Design Specifications
+7.1 Layout
+                                                      * Centered, column-based layout
+
+                                                      * Light grey background for the entire page
+
+                                                      * Visual order:
+
+                                                         1. Title Button
+
+                                                         2. NYC Background & Street
+
+                                                         3. Character Buttons
+
+7.2 Title Button
+                                                            * Large, high-contrast button
+
+                                                            * Text: “THE STREETS OF NEW YORK”
+
+                                                            * Centered horizontally
+
+                                                            * Non-interactive (branding element)
+
+7.3 Street Scene
+                                                               * Width: Large enough to span most of the screen
+
+                                                               * Height: Tall enough for multiple walking characters
+
+                                                               * Elements:
+
+                                                                  * Skyscrapers in the background
+
+                                                                  * Small storefronts beneath buildings
+
+                                                                  * Crosswalk area with pedestrian walk/stop signage
+
+7.4 Buttons
+                                                                     * Five clearly labeled buttons
+
+                                                                     * Positioned below the street
+
+                                                                     * Large enough for accessibility
+
+                                                                     * Clear descriptive text matching character definitions
+
+________________
+
+
+8. Success Criteria
+                                                                        * Every button click produces a visible walking character
+
+                                                                        * Multiple characters can appear and animate simultaneously
+
+                                                                        * Layout remains centered and readable across screen sizes
+
+                                                                        * Application runs smoothly without animation conflicts
+
+________________
+
+
+9. Future Enhancements (Optional)
+                                                                           * Traffic light animation logic
+
+                                                                           * Sound effects (street noise, footsteps)
+
+                                                                           * Mobile responsiveness
+
+                                                                           * Day/Night mode
+
+                                                                           * Character speed variation
+
+                                                                           * Click counters per character
