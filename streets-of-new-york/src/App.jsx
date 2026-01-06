@@ -2,22 +2,12 @@ import './App.css'
 import { useMemo, useState } from 'react'
 import { CHARACTER_TYPES } from './characterTypes.js'
 import { StreetScene } from './components/StreetScene.jsx'
+import { createId, rand } from './utils/random.js'
 
 function App() {
   const [characters, setCharacters] = useState([])
 
   const lanes = useMemo(() => [0, 1, 2, 3, 4], [])
-
-  function createId() {
-    if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
-      return crypto.randomUUID()
-    }
-    return `${Date.now()}-${Math.random().toString(16).slice(2)}`
-  }
-
-  function rand(min, max) {
-    return Math.random() * (max - min) + min
-  }
 
   function spawn(typeKey) {
     setCharacters((prev) => {

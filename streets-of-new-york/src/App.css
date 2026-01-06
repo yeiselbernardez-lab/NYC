@@ -1,42 +1,58 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 28px 16px 40px;
+}
+
+.titleButton {
+  width: min(1100px, 96vw);
+  border-radius: 18px;
+  padding: 18px 18px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  font-size: clamp(22px, 3.4vw, 42px);
   text-align: center;
+  background: linear-gradient(180deg, #111827, #0b1220);
+  color: #f9fafb;
+  border: 2px solid rgba(255, 255, 255, 0.16);
+  cursor: default;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.titleButton:disabled {
+  opacity: 1;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+.controls {
+  width: min(1100px, 96vw);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.spawnButton {
+  border-radius: 14px;
+  padding: 14px 14px;
+  font-weight: 800;
+  text-align: left;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0)),
+    linear-gradient(180deg, #111827, #0b1220);
+}
+
+.spawnButton:hover {
+  border-color: rgba(147, 197, 253, 0.95);
+}
+
+.spawnButton:focus-visible {
+  outline: 4px solid rgba(147, 197, 253, 0.95);
+  outline-offset: 3px;
+}
+
+@media (max-width: 420px) {
+  .spawnButton {
+    text-align: center;
   }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
 }
